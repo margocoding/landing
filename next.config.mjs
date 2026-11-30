@@ -2,7 +2,7 @@
 const nextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
-  
+  output: 'standalone',
   images: { formats: ["image/avif", "image/webp"] },
   async headers() {
     return [
