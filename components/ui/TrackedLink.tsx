@@ -8,7 +8,7 @@ type Props = Omit<ComponentProps<typeof Link>, "onClick"> & { goal?: Goal };
 
 /** Ссылка с отправкой цели в Метрику. Внешние адреса открываются в новой вкладке. */
 export function TrackedLink({ goal, href, children, ...rest }: Props) {
-  const external = typeof href === "string" && /^(https?:|mailto:|tg:)/.test(href);
+  // const external = typeof href === "string" && /^(https?:|mailto:|tg:)/.test(href);
   return (
     <Link
       href={href}
