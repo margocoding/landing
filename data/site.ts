@@ -25,11 +25,11 @@ export interface Contact {
 export const KWORK_PROFILE = "https://kwork.ru/user/danil_fullstack";
 
 export const CONTACTS: Contact[] = [
-  { key: "telegram", label: "Telegram", display: null, href: null },
-  { key: "email", label: "Email", display: null, href: null },
+  { key: "telegram", label: "Telegram", display: '@flofeyka', href: 'https://t.me/flofeyka' },
+  { key: "email", label: "Email", display: 'danilbashirov0@gmail.com', href: 'mailto:danilbashirov0@gmail.com' },
   { key: "kwork", label: "Kwork", display: "danil_fullstack", href: KWORK_PROFILE },
-  { key: "flru", label: "FL.ru", display: null, href: null },
-  { key: "github", label: "GitHub", display: null, href: null },
+  { key: "flru", label: "FL.ru", display: 'Danil Bashirov', href: 'https://www.fl.ru/users/flofey/' },
+  { key: "github", label: "GitHub", display: '@margocoding', href: 'https://github.com/margocoding' },
 ];
 
 export const activeContacts = () => CONTACTS.filter((c) => c.href);
